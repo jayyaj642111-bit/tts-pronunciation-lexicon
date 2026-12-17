@@ -1,0 +1,1744 @@
+{
+  "name": "Tech terms TTS engines mispronounce",
+  "source": "https://voicesmiths.com/pronounce/developers",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "VoiceSmiths (https://voicesmiths.com/pronounce/developers)",
+  "terms": [
+    {
+      "term": "AJAX",
+      "sayLike": "AY-jacks",
+      "ipa": "/ˈeɪdʒæks/",
+      "ttsAlias": "ay jacks",
+      "commonMistakes": "spelling it out",
+      "why": "Said as one word, AY-jacks, like the Greek hero.",
+      "page": "https://voicesmiths.com/pronounce/ajax",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/ajax-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/ajax-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/ajax-example.mp3"
+      }
+    },
+    {
+      "term": "Angular",
+      "sayLike": "ANG-gyuh-ler",
+      "ipa": "/ˈæŋ.ɡjə.lə/",
+      "ttsAlias": "ang gyoo ler",
+      "commonMistakes": "“ANG-goo-lar”, “an-GYOO-lar”",
+      "why": "Angular is the English adjective angular, stressed on the first syllable, with “gu” said “gyuh”, including a y sound, like the end of “regular”. Cambridge gives UK /ˈæŋ.ɡjə.lər/ and US /ˈæŋ.ɡjə.lɚ/.",
+      "page": "https://voicesmiths.com/pronounce/angular",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/angular-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/angular-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/angular-example.mp3"
+      }
+    },
+    {
+      "term": "API",
+      "sayLike": "A-P-I",
+      "ipa": "/ˌeɪ piː ˈaɪ/",
+      "ttsAlias": "ay pee eye",
+      "commonMistakes": "saying it as one word, \"appy\"",
+      "why": "Three separate letters. It is an initialism, not an acronym, so it is never said as \"appy\".",
+      "page": "https://voicesmiths.com/pronounce/api",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/api-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/api-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/api-example.mp3"
+      }
+    },
+    {
+      "term": "Arduino",
+      "sayLike": "ar-DWEE-noh",
+      "ipa": "/ɑːrˈdwiːnoʊ/",
+      "ttsAlias": "ar dwee noh",
+      "commonMistakes": "\"ar-doo-EE-noh\", \"AR-dew-eye-noh\", \"ar-DOO-ee-no\"",
+      "why": "The name comes from the Bar di Re Arduino in Ivrea, Italy, where some founders used to meet; the bar is named after Arduin of Ivrea, a medieval king. In Italian the \"ui\" glides into one syllable, \"dwee\", so the word has three syllables with the stress on DWEE. Splitting it into \"doo-ee\" is the usual slip. Wikipedia gives /ɑːrˈdwiːnoʊ/.",
+      "page": "https://voicesmiths.com/pronounce/arduino",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/arduino-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/arduino-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/arduino-example.mp3"
+      }
+    },
+    {
+      "term": "ASCII",
+      "sayLike": "ASS-kee",
+      "ipa": "/ˈæski/",
+      "ttsAlias": "ass kee",
+      "commonMistakes": "\"ay-ess-see-eye-eye\", \"ask two\" (reading II as a Roman numeral)",
+      "why": "All-caps acronyms invite letter-by-letter reading, and the final II even looks like a Roman numeral two. It has always been read as one word: ASC is \"ass\", CII collapses to \"kee\", with stress on the first syllable. The Wikipedia article on ASCII gives /ˈæski/, ASS-kee, with an audio clip.",
+      "page": "https://voicesmiths.com/pronounce/ascii",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/ascii-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/ascii-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/ascii-example.mp3"
+      }
+    },
+    {
+      "term": "awk",
+      "sayLike": "AWK",
+      "ipa": "/ɔːk/",
+      "ttsAlias": "auk",
+      "commonMistakes": "“A-W-K” spelled out, “ack”",
+      "why": "The name is the initials of its three authors, Alfred Aho, Peter Weinberger and Brian Kernighan, but it is said as one word, like the seabird “auk” or the start of “awkward”: /ɔːk/. Wikipedia and Wiktionary both give /ɔːk/.",
+      "page": "https://voicesmiths.com/pronounce/awk",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/awk-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/awk-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/awk-example.mp3"
+      }
+    },
+    {
+      "term": "Azure",
+      "sayLike": "AZH-ur",
+      "ipa": "/ˈæʒər/",
+      "ttsAlias": "azh ur",
+      "commonMistakes": "\"a-ZYOOR\", \"AY-zure\"",
+      "why": "Microsoft says AZH-ur with the stress up front and a reduced second syllable. British English also allows end stress, but Microsoft's own material is consistent.",
+      "page": "https://voicesmiths.com/pronounce/azure",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/azure-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/azure-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/azure-example.mp3"
+      }
+    },
+    {
+      "term": "Babel",
+      "sayLike": "BAY-bul",
+      "ipa": "/ˈbeɪbəl/",
+      "ttsAlias": "bay bul",
+      "commonMistakes": "\"BAB-ul\"",
+      "why": "Named after the Tower of Babel and read BAY-bul with front stress. The variant BAB-ul is heard in American English, but the project and its author use BAY-bul.",
+      "page": "https://voicesmiths.com/pronounce/babel",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/babel-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/babel-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/babel-example.mp3"
+      }
+    },
+    {
+      "term": "Bash",
+      "sayLike": "bash",
+      "ipa": "/bæʃ/",
+      "ttsAlias": "bash",
+      "commonMistakes": "spelling it out letter by letter",
+      "why": "It is simply the English word bash, one syllable. The full name puns on its predecessor, the Bourne shell, as \"born again\".",
+      "page": "https://voicesmiths.com/pronounce/bash",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/bash-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/bash-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/bash-example.mp3"
+      }
+    },
+    {
+      "term": "Blender",
+      "sayLike": "BLEN-der",
+      "ipa": "/ˈblendə/",
+      "ttsAlias": "blender",
+      "commonMistakes": "\"BLAN-der\", \"blen-DER\"",
+      "why": "Blender is the English word for a kitchen blender: a short e as in bed, stressed on the first syllable. According to Wikipedia, the name comes from a song by the Swiss band Yello that NeoGeo used in its showreel. Cambridge gives UK /ˈblen.dər/ and US /ˈblen.dɚ/.",
+      "page": "https://voicesmiths.com/pronounce/blender",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/blender-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/blender-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/blender-example.mp3"
+      }
+    },
+    {
+      "term": "Bun",
+      "sayLike": "BUN",
+      "ipa": "/bʌn/",
+      "ttsAlias": "bun",
+      "commonMistakes": "“boon”, “bun” with the u of “put”",
+      "why": "Bun is the English word bun, with the short u of “cup”. Jarred Sumner told InfoWorld that a friend suggested it because her bunny is named Bun; the logo later became a bao-style bun, and the name happens to echo “bundle”.",
+      "page": "https://voicesmiths.com/pronounce/bun",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/bun-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/bun-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/bun-example.mp3"
+      }
+    },
+    {
+      "term": "cache",
+      "sayLike": "cash",
+      "ipa": "/kæʃ/",
+      "ttsAlias": "cash",
+      "commonMistakes": "\"ka-SHAY\", like cachet",
+      "why": "It is a homophone of cash, one syllable. The two-syllable ka-SHAY is cachet, a different word meaning prestige.",
+      "page": "https://voicesmiths.com/pronounce/cache",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/cache-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/cache-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/cache-example.mp3"
+      }
+    },
+    {
+      "term": "Caddy",
+      "sayLike": "CAD-ee",
+      "ipa": "/ˈkædi/",
+      "ttsAlias": "cad ee",
+      "commonMistakes": "\"KAY-dee\"",
+      "why": "Same as the golf caddy, with a short a in the first syllable.",
+      "page": "https://voicesmiths.com/pronounce/caddy",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/caddy-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/caddy-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/caddy-example.mp3"
+      }
+    },
+    {
+      "term": "Ceph",
+      "sayLike": "SEF",
+      "ipa": "/ˈsɛf/",
+      "ttsAlias": "seff",
+      "commonMistakes": "\"kef\", \"sep\", \"SEF-ee\", \"C-E-P-H\" spelled out",
+      "why": "The name is short for \"cephalopod\", the octopus family, a nod to an octopus doing many things in parallel. In English ceph- words the c is an s and ph is an f, giving the single syllable SEF. Reading the C as k or splitting ph comes from going letter by letter. Wikipedia gives /ˈsɛf/.",
+      "page": "https://voicesmiths.com/pronounce/ceph",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/ceph-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/ceph-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/ceph-example.mp3"
+      }
+    },
+    {
+      "term": "char",
+      "sayLike": "CHAR",
+      "ipa": "/tʃɑː/",
+      "ttsAlias": "char",
+      "commonMistakes": "“car”, “care”",
+      "why": "char is short for character, which is said KA-rak-ter, so many people say “car” or “care”. Bjarne Stroustrup, creator of C++, answers this in his FAQ: char is usually pronounced “tchar”, not “kar”, adding that nobody ever accused English spelling and pronunciation of being logical. “Tchar” is just the English word char.",
+      "page": "https://voicesmiths.com/pronounce/char",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/char-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/char-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/char-example.mp3"
+      }
+    },
+    {
+      "term": "Chromium",
+      "sayLike": "KROH-mee-um",
+      "ipa": "/ˈkrəʊmiəm/",
+      "ttsAlias": "kroh mee um",
+      "commonMistakes": "\"CHROH-mee-um\" with the ch of church, \"krome-YUM\", \"kroh-MY-um\"",
+      "why": "The name comes from the metal: chrome plating is made with chromium, so the open-source base of Chrome was named after it. It is said like the chemical element: ch is a k, stress on the first syllable, KROH-mee-um. Cambridge gives UK /ˈkrəʊ.mi.əm/ and US /ˈkroʊ.mi.əm/.",
+      "page": "https://voicesmiths.com/pronounce/chromium",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/chromium-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/chromium-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/chromium-example.mp3"
+      }
+    },
+    {
+      "term": "CI/CD",
+      "sayLike": "C-I-C-D",
+      "ipa": "/ˌsiː aɪ siː ˈdiː/",
+      "ttsAlias": "see eye see dee",
+      "commonMistakes": "\"sid\"",
+      "why": "Four letters said separately, with the slash silent. CI is continuous integration; CD is either continuous delivery or continuous deployment, which differ in meaning but not in how you say it.",
+      "page": "https://voicesmiths.com/pronounce/cicd",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/cicd-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/cicd-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/cicd-example.mp3"
+      }
+    },
+    {
+      "term": "Clojure",
+      "sayLike": "KLOH-zher",
+      "ipa": "/ˈkloʊʒər/",
+      "ttsAlias": "kloh zher",
+      "commonMistakes": "\"KLOH-jer\", \"klo-JOOR\", \"CLO-jure\"",
+      "why": "It sounds exactly like the programming term \"closure\"; the s is simply swapped for a j. Since English j is normally a hard \"j\", people read it as KLOH-jer or klo-JOOR. The j here takes the \"zh\" sound of closure. Wikipedia gives /ˈkloʊʒər/, \"like closure\".",
+      "page": "https://voicesmiths.com/pronounce/clojure",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/clojure-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/clojure-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/clojure-example.mp3"
+      }
+    },
+    {
+      "term": "cron",
+      "sayLike": "cron",
+      "ipa": "/krɒn/",
+      "ttsAlias": "krahn",
+      "commonMistakes": "\"crown\"",
+      "why": "One syllable, rhyming with con, not crown. The name comes from the Greek chronos, time.",
+      "page": "https://voicesmiths.com/pronounce/cron",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/cron-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/cron-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/cron-example.mp3"
+      }
+    },
+    {
+      "term": "CUDA",
+      "sayLike": "KOO-duh",
+      "ipa": "/ˈkuːdə/",
+      "ttsAlias": "koo duh",
+      "commonMistakes": "spelling it out",
+      "why": "One word, KOO-duh, with a long oo and front stress. It stands for Compute Unified Device Architecture, though nobody ever says the full name.",
+      "page": "https://voicesmiths.com/pronounce/cuda",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/cuda-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/cuda-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/cuda-example.mp3"
+      }
+    },
+    {
+      "term": "daemon",
+      "sayLike": "DEE-mun",
+      "ipa": "/ˈdiːmən/",
+      "ttsAlias": "dee mun",
+      "commonMistakes": "\"DAY-mon\"",
+      "why": "It is said DEE-mun, exactly like demon. The ae is Greek spelling and does not change the sound.",
+      "page": "https://voicesmiths.com/pronounce/daemon",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/daemon-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/daemon-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/daemon-example.mp3"
+      }
+    },
+    {
+      "term": "Dart",
+      "sayLike": "DART",
+      "ipa": "/dɑːt/",
+      "ttsAlias": "dart",
+      "commonMistakes": "\"DAR-tuh\" with an extra vowel, \"dot\", \"dirt\"",
+      "why": "Dart is simply the English word dart, and it is said the same way: one syllable, a long \"ah\", and a light t at the end with no extra vowel after it. Cambridge gives UK /dɑːt/ and US /dɑːrt/.",
+      "page": "https://voicesmiths.com/pronounce/dart",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/dart-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/dart-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/dart-example.mp3"
+      }
+    },
+    {
+      "term": "Debian",
+      "sayLike": "DEB-ee-un",
+      "ipa": "/ˈdɛbiən/",
+      "ttsAlias": "debb ee un",
+      "commonMistakes": "\"dee-BEE-an\", \"DAY-bee-an\"",
+      "why": "The name blends founder Ian Murdock with Debra, his then girlfriend, so the first syllable is Deb as in Debra, and it carries the stress.",
+      "page": "https://voicesmiths.com/pronounce/debian",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/debian-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/debian-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/debian-example.mp3"
+      }
+    },
+    {
+      "term": "Deno",
+      "sayLike": "DEE-no",
+      "ipa": "/ˈdiːnoʊ/",
+      "ttsAlias": "dee no",
+      "commonMistakes": "\"DEN-oh\"",
+      "why": "The name is an anagram of node, said DEE-no with a long first syllable.",
+      "page": "https://voicesmiths.com/pronounce/deno",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/deno-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/deno-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/deno-example.mp3"
+      }
+    },
+    {
+      "term": "DevOps",
+      "sayLike": "DEV-ops",
+      "ipa": "/ˈdɛvɒps/",
+      "ttsAlias": "dev ops",
+      "commonMistakes": "spelling it out",
+      "why": "Two syllables stressed up front: dev plus ops. It is a blend of development and operations, not an initialism, so it is never spelled out.",
+      "page": "https://voicesmiths.com/pronounce/devops",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/devops-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/devops-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/devops-example.mp3"
+      }
+    },
+    {
+      "term": "Django",
+      "sayLike": "JANG-oh",
+      "ipa": "/ˈdʒæŋɡoʊ/",
+      "ttsAlias": "jang oh",
+      "commonMistakes": "\"duh-JANG-go\", \"DEE-jango\", \"dee-JAN-go\"",
+      "why": "The opening \"Dj\" is rare in English, so many people sound the D on its own. The framework is named after the 1930s jazz guitarist Django Reinhardt, and the official FAQ is blunt: JANG-oh, rhymes with FANG-oh, the D is silent. The team even recorded an audio clip of it.",
+      "page": "https://voicesmiths.com/pronounce/django",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/django-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/django-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/django-example.mp3"
+      }
+    },
+    {
+      "term": "Docker",
+      "sayLike": "DOCK-er",
+      "ipa": "/ˈdɒkər/",
+      "ttsAlias": "docker",
+      "commonMistakes": "\"doh-ker\", \"dock-AIR\"",
+      "why": "The word itself is easy; the mistake is stretching it. Two syllables, stress on the first, exactly dock plus -er.",
+      "page": "https://voicesmiths.com/pronounce/docker",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/docker-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/docker-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/docker-example.mp3"
+      }
+    },
+    {
+      "term": "Elixir",
+      "sayLike": "ih-LIK-ser",
+      "ipa": "/ɪˈlɪksər/",
+      "ttsAlias": "ih lick ser",
+      "commonMistakes": "\"EL-ix-eer\"",
+      "why": "Stress on the second syllable, exactly like the English word for a magical potion.",
+      "page": "https://voicesmiths.com/pronounce/elixir",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/elixir-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/elixir-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/elixir-example.mp3"
+      }
+    },
+    {
+      "term": "emoji",
+      "sayLike": "ih-MOH-jee",
+      "ipa": "/ɪˈməʊ.dʒi/",
+      "ttsAlias": "ih moh jee",
+      "commonMistakes": "“EE-moh-jee”, “EM-oh-jay”",
+      "why": "Emoji comes from Japanese 絵文字: e, “picture”, plus moji, “character”. It is unrelated to “emotion”. In English the stress is on the second syllable, MOH, and the first e is a light “ih”. Cambridge gives UK /ɪˈməʊ.dʒi/ and US /ɪˈmoʊ.dʒi/.",
+      "page": "https://voicesmiths.com/pronounce/emoji",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/emoji-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/emoji-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/emoji-example.mp3"
+      }
+    },
+    {
+      "term": "Erlang",
+      "sayLike": "UR-lang",
+      "ipa": "/ˈɜːlæŋ/",
+      "ttsAlias": "err lang",
+      "commonMistakes": "\"AIR-lang\", \"ER-long\", \"er-LANG\"",
+      "why": "The name is read as a nod to the Danish mathematician Agner Krarup Erlang, after whom the telephone-traffic unit is named, and also as short for Ericsson Language. In English the er is as in her, the stress is first, and \"lang\" is the start of language: UR-lang. Wikipedia gives /ˈɜːrlæŋ/.",
+      "page": "https://voicesmiths.com/pronounce/erlang",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/erlang-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/erlang-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/erlang-example.mp3"
+      }
+    },
+    {
+      "term": "ESLint",
+      "sayLike": "ES-lint",
+      "ipa": "/ˌiː ɛs ˈlɪnt/",
+      "ttsAlias": "ee ess lint",
+      "commonMistakes": "\"ess-lint\" squashed together",
+      "why": "ES stands for ECMAScript and is spelled out, then lint.",
+      "page": "https://voicesmiths.com/pronounce/eslint",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/eslint-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/eslint-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/eslint-example.mp3"
+      }
+    },
+    {
+      "term": "etcd",
+      "sayLike": "ET-see-dee",
+      "ipa": "/ˈɛtsiːdiː/",
+      "ttsAlias": "et see dee",
+      "commonMistakes": "\"E-T-C-D\" spelled out, \"et-cetera-dee\", \"etsed\"",
+      "why": "It is all lower case with four consonant letters bunched together, so it is unclear where to split it. The name is the Unix config directory /etc plus d for distributed, so \"et\" is said as a syllable and c and d as letters. The official FAQ gives /ˈɛtsiːdiː/, meaning \"distributed etc directory\".",
+      "page": "https://voicesmiths.com/pronounce/etcd",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/etcd-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/etcd-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/etcd-example.mp3"
+      }
+    },
+    {
+      "term": "Ethereum",
+      "sayLike": "ih-THEER-ee-um",
+      "ipa": "/ɪˈθɪəriəm/",
+      "ttsAlias": "ih theer ee um",
+      "commonMistakes": "\"ETH-ur-ee-um\", \"ee-thuh-REE-um\"",
+      "why": "Seeing \"ether\" first, many people stress ETH, or push the stress onto the -eum ending. The stress actually falls on the second syllable, THEER, just as in \"ethereal\". The name plays on the ether of old physics. Collins Dictionary gives ɪˈθɪərɪəm.",
+      "page": "https://voicesmiths.com/pronounce/ethereum",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/ethereum-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/ethereum-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/ethereum-example.mp3"
+      }
+    },
+    {
+      "term": "Flask",
+      "sayLike": "FLAHSK",
+      "ipa": "/flɑːsk/",
+      "ttsAlias": "flask",
+      "commonMistakes": "“fuh-LAS-kuh”, “flayk”",
+      "why": "Flask is the English word flask, one syllable. British and American English differ on the vowel: British uses the long a of “father”, flahsk; American the short a of “cat”. Cambridge gives UK /flɑːsk/ and US /flæsk/. Chinese learners often add vowels between the consonants.",
+      "page": "https://voicesmiths.com/pronounce/flask",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/flask-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/flask-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/flask-example.mp3"
+      }
+    },
+    {
+      "term": "Flutter",
+      "sayLike": "FLUT-er",
+      "ipa": "/ˈflʌtə/",
+      "ttsAlias": "flutter",
+      "commonMistakes": "\"FLOO-ter\", \"flu-TER\"",
+      "why": "Flutter is the ordinary English word for a quick flapping movement. The u is the short vowel of \"cup\", and the stress is on the first syllable: FLUT-er. Learners often read the u as \"oo\". Cambridge gives UK /ˈflʌt.ər/ and US /ˈflʌt̬.ɚ/.",
+      "page": "https://voicesmiths.com/pronounce/flutter",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/flutter-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/flutter-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/flutter-example.mp3"
+      }
+    },
+    {
+      "term": "GIF",
+      "sayLike": "jif / gif",
+      "ipa": "/dʒɪf/ or /ɡɪf/",
+      "ttsAlias": "jif",
+      "commonMistakes": "spelling it out as \"gee-eye-eff\"",
+      "why": "Its inventor, Steve Wilhite, insisted on the soft g, \"jif\". The hard g is more common in practice, and dictionaries list both. The one clear mistake is spelling it out letter by letter.",
+      "page": "https://voicesmiths.com/pronounce/gif",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/gif-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/gif-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/gif-example.mp3"
+      }
+    },
+    {
+      "term": "Git",
+      "sayLike": "git",
+      "ipa": "/ɡɪt/",
+      "ttsAlias": "ghit",
+      "commonMistakes": "using a soft g, \"jit\"",
+      "why": "Hard g, as in get, never \"jit\". English gi- can be hard (give, girl) or soft (giant), which is exactly why models guess wrong.",
+      "page": "https://voicesmiths.com/pronounce/git",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/git-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/git-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/git-example.mp3"
+      }
+    },
+    {
+      "term": "GNOME",
+      "sayLike": "guh-NOME",
+      "ipa": "/ɡəˈnoʊm/",
+      "ttsAlias": "guh nome",
+      "commonMistakes": "\"G-N-O-M-E\" spelled out, \"guh-NO-mee\"",
+      "why": "In the English word gnome the g is silent, so some say \"nome\", while the all-caps spelling makes others spell it out. The name comes from GNU, which has always been \"guh-NEW\", so the old project FAQ says GNOME is officially \"guh-NOME\". Wikipedia lists both /ɡəˈnoʊm/ and /ˈnoʊm/.",
+      "page": "https://voicesmiths.com/pronounce/gnome",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/gnome-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/gnome-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/gnome-example.mp3"
+      }
+    },
+    {
+      "term": "GNU",
+      "sayLike": "guh-NOO",
+      "ipa": "/ɡəˈnuː/",
+      "ttsAlias": "guh noo",
+      "commonMistakes": "saying \"new\" or spelling out \"gee-en-you\"",
+      "why": "Richard Stallman asks specifically that the g be pronounced, giving two syllables, guh-NOO, to distinguish it from the animal, which is said \"new\".",
+      "page": "https://voicesmiths.com/pronounce/gnu",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/gnu-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/gnu-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/gnu-example.mp3"
+      }
+    },
+    {
+      "term": "Go",
+      "sayLike": "go",
+      "ipa": "/ɡoʊ/",
+      "ttsAlias": "go",
+      "commonMistakes": "saying \"GO-lang\" in speech",
+      "why": "The language is called Go. Golang comes from the domain golang.org; it is fine in writing, but in speech people just say Go.",
+      "page": "https://voicesmiths.com/pronounce/golang",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/golang-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/golang-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/golang-example.mp3"
+      }
+    },
+    {
+      "term": "Godot",
+      "sayLike": "GOD-oh",
+      "ipa": "/ˈɡɒdoʊ/",
+      "ttsAlias": "god oh",
+      "commonMistakes": "“go-DOT” stressed at the end with a hard t, “god-OT”",
+      "why": "The engine is named after Samuel Beckett’s play Waiting for Godot. The official press kit says Godot is usually pronounced as in the play, and that different languages say it differently, “and we find it beautiful”. In English the usual reading is GOD-oh, stressed first, with a silent t.",
+      "page": "https://voicesmiths.com/pronounce/godot",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/godot-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/godot-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/godot-example.mp3"
+      }
+    },
+    {
+      "term": "Grafana",
+      "sayLike": "gruh-FAH-nuh",
+      "ipa": "/ɡrəˈfɑːnə/",
+      "ttsAlias": "gruh fah nuh",
+      "commonMistakes": "\"gra-FAY-nuh\"",
+      "why": "Stress in the middle, and the middle vowel is ah, not ay. The name is coined in an Italianate style and follows Romance vowels.",
+      "page": "https://voicesmiths.com/pronounce/grafana",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/grafana-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/grafana-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/grafana-example.mp3"
+      }
+    },
+    {
+      "term": "GraphQL",
+      "sayLike": "graph-Q-L",
+      "ipa": "/ˈɡræf kjuː ɛl/",
+      "ttsAlias": "graff cue ell",
+      "commonMistakes": "\"graph-quill\"",
+      "why": "Say graph, then the letters Q and L. It is not quill.",
+      "page": "https://voicesmiths.com/pronounce/graphql",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/graphql-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/graphql-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/graphql-example.mp3"
+      }
+    },
+    {
+      "term": "GUI",
+      "sayLike": "GOO-ee / G-U-I",
+      "ipa": "/ˈɡuːi/ or /ˌdʒiː juː ˈaɪ/",
+      "ttsAlias": "goo ee",
+      "commonMistakes": "\"gwee\"",
+      "why": "Say it as the word GOO-ee, like gooey, or spell it out G-U-I. Both are fine; \"gwee\" is not.",
+      "page": "https://voicesmiths.com/pronounce/gui",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/gui-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/gui-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/gui-example.mp3"
+      }
+    },
+    {
+      "term": "GUID",
+      "sayLike": "GOO-id",
+      "ipa": "/ˈɡuː.ɪd/",
+      "ttsAlias": "goo id",
+      "commonMistakes": "“G-U-I-D” spelled out, “guide”",
+      "why": "GUID is an acronym, but developers usually say it as a word. The most common reading is two syllables, GOO-id; others say one syllable, “gwid”, rhyming with “squid”. Microsoft has never published an official pronunciation, and both have coexisted since the COM era. Spelling it out is not wrong, just less common.",
+      "page": "https://voicesmiths.com/pronounce/guid",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/guid-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/guid-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/guid-example.mp3"
+      }
+    },
+    {
+      "term": "Hadoop",
+      "sayLike": "huh-DOOP",
+      "ipa": "/həˈduːp/",
+      "ttsAlias": "huh doop",
+      "commonMistakes": "\"HAD-oop\", \"HAY-doop\", \"ha-DOP\"",
+      "why": "It is not an English word: Doug Cutting named it after his son’s toy elephant, so spelling rules do not help. The stress is on the second syllable, DOOP, with a weak \"huh\" before it. People often stress HA or split it into \"had\" plus \"oop\". Wikipedia gives /həˈduːp/.",
+      "page": "https://voicesmiths.com/pronounce/hadoop",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/hadoop-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/hadoop-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/hadoop-example.mp3"
+      }
+    },
+    {
+      "term": "iOS",
+      "sayLike": "i-O-S",
+      "ipa": "/ˌaɪ oʊ ˈɛs/",
+      "ttsAlias": "eye oh ess",
+      "commonMistakes": "\"EYE-oss\" as one word",
+      "why": "Three parts, said separately: eye, oh, ess. Never squashed into one syllable.",
+      "page": "https://voicesmiths.com/pronounce/ios",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/ios-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/ios-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/ios-example.mp3"
+      }
+    },
+    {
+      "term": "Jaeger",
+      "sayLike": "YAY-ger",
+      "ipa": "/ˈjeɪɡər/",
+      "ttsAlias": "yay ger",
+      "commonMistakes": "\"JAY-ger\", \"JAG-er\"",
+      "why": "English readers see the J and say \"jay\", but the name is German, where J sounds like Y. The Uber Engineering blog that introduced it gives the reading as ˈyā-gər, German for hunter, chosen after weeks of brainstorming around tracing, detectives and hunting.",
+      "page": "https://voicesmiths.com/pronounce/jaeger",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/jaeger-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/jaeger-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/jaeger-example.mp3"
+      }
+    },
+    {
+      "term": "Jenkins",
+      "sayLike": "JENG-kinz",
+      "ipa": "/ˈdʒeŋkɪnz/",
+      "ttsAlias": "jenkins",
+      "commonMistakes": "\"jen-KINS\", \"JEN-kiss\"",
+      "why": "Jenkins is a common English surname, stressed on the first syllable; the n before k turns into an \"ng\" sound and the final s is a voiced z: JENG-kinz. Kawaguchi has said both Hudson and Jenkins were picked for a butler theme, which is why the mascot is a butler; the community voted for Jenkins in 2011 after a dispute with Oracle over the Hudson trademark.",
+      "page": "https://voicesmiths.com/pronounce/jenkins",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/jenkins-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/jenkins-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/jenkins-example.mp3"
+      }
+    },
+    {
+      "term": "Jinja",
+      "sayLike": "JIN-jah",
+      "ipa": "/ˈdʒɪndʒə/",
+      "ttsAlias": "jin jah",
+      "commonMistakes": "\"JIN-ya\", \"HEEN-ha\", \"jin-JAY\"",
+      "why": "Jinja is the romanised Japanese word for a Shinto shrine. The official FAQ explains the choice: temple and template sound alike in English. So both j’s are the j of jam, stressed on the first syllable: JIN-jah.",
+      "page": "https://voicesmiths.com/pronounce/jinja",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/jinja-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/jinja-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/jinja-example.mp3"
+      }
+    },
+    {
+      "term": "Jira",
+      "sayLike": "JEE-ruh",
+      "ipa": "/ˈdʒiːrə/",
+      "ttsAlias": "jee ruh",
+      "commonMistakes": "\"JY-ruh\", \"JEER-uh\", \"J-I-R-A\" spelled out",
+      "why": "The name is the last two syllables of Gojira, the Japanese name for Godzilla, and began as an Atlassian nickname for Bugzilla. The Japanese \"ji\" is \"jee\", so it is JEE-ruh, not \"JY-ruh\". The old all-caps spelling JIRA also made it look like an acronym. Wikipedia gives /ˈdʒiːrə/, JEE-rə.",
+      "page": "https://voicesmiths.com/pronounce/jira",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/jira-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/jira-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/jira-example.mp3"
+      }
+    },
+    {
+      "term": "JPEG",
+      "sayLike": "JAY-peg",
+      "ipa": "/ˈdʒeɪ.peɡ/",
+      "ttsAlias": "jay peg",
+      "commonMistakes": "“J-P-E-G” spelled out, “jay-PEEG”",
+      "why": "JPEG abbreviates the Joint Photographic Experts Group, the committee behind the standard, but it is read as a word: the letter J, “jay”, then “peg”, stressed first. Cambridge and Wikipedia both give /ˈdʒeɪ.peɡ/.",
+      "page": "https://voicesmiths.com/pronounce/jpeg",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/jpeg-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/jpeg-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/jpeg-example.mp3"
+      }
+    },
+    {
+      "term": "JSON",
+      "sayLike": "JAY-sun",
+      "ipa": "/ˈdʒeɪsən/ or /dʒeɪˈsɒn/",
+      "ttsAlias": "jay sun",
+      "commonMistakes": "spelling it out as \"jay-ess-oh-en\"",
+      "why": "Its creator, Douglas Crockford, says he pronounces it like the name Jason. The variant jay-SON, stressed on the second syllable, is also widespread. Neither spells it out.",
+      "page": "https://voicesmiths.com/pronounce/json",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/json-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/json-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/json-example.mp3"
+      }
+    },
+    {
+      "term": "Jupyter",
+      "sayLike": "JOO-pih-ter",
+      "ipa": "/ˈdʒuːpɪtər/",
+      "ttsAlias": "joo pit er",
+      "commonMistakes": "\"joo-PIE-ter\"",
+      "why": "It sounds exactly like the planet Jupiter; the y only marks the three languages behind it, Julia, Python and R.",
+      "page": "https://voicesmiths.com/pronounce/jupyter",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/jupyter-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/jupyter-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/jupyter-example.mp3"
+      }
+    },
+    {
+      "term": "JWT",
+      "sayLike": "jot",
+      "ipa": "/dʒɒt/",
+      "ttsAlias": "jot",
+      "commonMistakes": "always spelling out \"jay-double-you-tee\"",
+      "why": "RFC 7519 gives a \"suggested pronunciation\": the English word \"jot\". Spelling it out is equally common in speech, and the spec does not rule it out.",
+      "page": "https://voicesmiths.com/pronounce/jwt",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/jwt-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/jwt-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/jwt-example.mp3"
+      }
+    },
+    {
+      "term": "Kafka",
+      "sayLike": "KAHF-kuh",
+      "ipa": "/ˈkɑːfkə/",
+      "ttsAlias": "kahf kuh",
+      "commonMistakes": "\"kaf-KAH\" with stress on the second syllable",
+      "why": "Stress lands on the first syllable and the second reduces to \"kuh\". Giving both syllables equal weight is what sounds off.",
+      "page": "https://voicesmiths.com/pronounce/kafka",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/kafka-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/kafka-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/kafka-example.mp3"
+      }
+    },
+    {
+      "term": "Kanban",
+      "sayLike": "KAN-ban",
+      "ipa": "/ˈkænbæn/",
+      "ttsAlias": "kan ban",
+      "commonMistakes": "\"kan-BAN\" with the stress moved to the end, \"KAYN-bayn\"",
+      "why": "Kanban is the Japanese 看板, meaning signboard. English reads it with the stress on the first syllable, and the vowels split by region: the Oxford Learner’s Dictionary gives UK /ˈkænbæn/, with the a of cat, and US /ˈkɑːnbɑːn/, with the a of father.",
+      "page": "https://voicesmiths.com/pronounce/kanban",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/kanban-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/kanban-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/kanban-example.mp3"
+      }
+    },
+    {
+      "term": "Keras",
+      "sayLike": "KEH-ras",
+      "ipa": "/ˈkɛrəs/",
+      "ttsAlias": "kerris",
+      "commonMistakes": "\"KAY-ras\", \"KEE-ras\", \"keh-RASS\"",
+      "why": "The official docs explain that Keras is the ancient Greek κέρας, meaning horn, from an image in the Odyssey: true dreams come through a gate of horn, false ones through a gate of ivory. The Greek word is stressed on the first syllable with a short e as in bed, so English speakers usually say KEH-ras, not KAY-ras.",
+      "page": "https://voicesmiths.com/pronounce/keras",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/keras-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/keras-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/keras-example.mp3"
+      }
+    },
+    {
+      "term": "Knative",
+      "sayLike": "KAY-nay-tiv",
+      "ipa": "/ˈkeɪneɪtɪv/",
+      "ttsAlias": "kay nay tiv",
+      "commonMistakes": "\"NAY-tiv\" with a silent K, \"kuh-NAY-tiv\"",
+      "why": "English words starting with kn (know, knife) drop the K, so many people say \"native\". Google at launch and the project docs both give kay-nay-tiv, with the K said as a letter for Kubernetes. In 2018 the project even filed an issue to change a README that said \"nā-tiv\" to match kay-nay-tiv.",
+      "page": "https://voicesmiths.com/pronounce/knative",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/knative-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/knative-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/knative-example.mp3"
+      }
+    },
+    {
+      "term": "Kotlin",
+      "sayLike": "KOT-lin",
+      "ipa": "/ˈkɒtlɪn/",
+      "ttsAlias": "kot lin",
+      "commonMistakes": "\"kot-LEEN\", \"KOHT-lin\", \"KOH-tlin\"",
+      "why": "It is named after Kotlin Island, a Russian island in the Gulf of Finland near Saint Petersburg, following Java’s precedent of an island name. In English it is two short syllables stressed on the first: KOT-lin, with a short o, not \"oh\". Learners often lengthen the o or turn \"lin\" into \"leen\". Wikipedia gives /ˈkɒtlɪn/.",
+      "page": "https://voicesmiths.com/pronounce/kotlin",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/kotlin-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/kotlin-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/kotlin-example.mp3"
+      }
+    },
+    {
+      "term": "kubectl",
+      "sayLike": "cube-cuttle",
+      "ipa": "/ˈkjuːb kʌtl/",
+      "ttsAlias": "cube cuttle",
+      "commonMistakes": "spelling out every letter",
+      "why": "The docs list several readings; the common ones are \"cube control\" and \"cube cuttle\". Nobody spells it out.",
+      "page": "https://voicesmiths.com/pronounce/kubectl",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/kubectl-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/kubectl-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/kubectl-example.mp3"
+      }
+    },
+    {
+      "term": "Kubernetes",
+      "sayLike": "koo-ber-NET-eez",
+      "ipa": "/ˌkuːbərˈnetiːz/",
+      "ttsAlias": "koo ber net ees",
+      "commonMistakes": "\"koo-ber-NIGHTS\", \"kyoo-ber-neats\"",
+      "why": "It comes from the Greek κυβερνήτης, meaning helmsman. The stress falls on the third syllable, NET, and the ending is \"eez\", not \"nights\". Native speakers miss this too, because -netes looks like -nights.",
+      "page": "https://voicesmiths.com/pronounce/kubernetes",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/kubernetes-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/kubernetes-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/kubernetes-example.mp3"
+      }
+    },
+    {
+      "term": "LaTeX",
+      "sayLike": "LAH-tek",
+      "ipa": "/ˈlɑːtɛk/",
+      "ttsAlias": "lah tek",
+      "commonMistakes": "\"LAY-teks\" like the rubber, \"lah-TEKS\"",
+      "why": "The final X is not the letter x but the Greek chi: TeX comes from the Greek τέχνη (art, craft), so it ends in a k or a throaty ch, never \"ks\". The spelling matches the rubber \"latex\", which is where the mistake comes from. The LaTeX project site says it is pronounced Lah-tech or Lay-tech, rhyming with \"blech\" or \"Bertolt Brecht\".",
+      "page": "https://voicesmiths.com/pronounce/latex",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/latex-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/latex-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/latex-example.mp3"
+      }
+    },
+    {
+      "term": "Linux",
+      "sayLike": "LIN-uks",
+      "ipa": "/ˈlɪnəks/",
+      "ttsAlias": "linn ucks",
+      "commonMistakes": "\"LYE-nucks\", \"LEEN-ooks\"",
+      "why": "Torvalds recorded a clip settling it: LIN-uks, with a short i, not \"lie\". His own name is LEE-nus in Finnish, and the English habit of saying LYE-nus dragged the kernel along with it.",
+      "page": "https://voicesmiths.com/pronounce/linux",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/linux-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/linux-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/linux-example.mp3"
+      }
+    },
+    {
+      "term": "LLaMA",
+      "sayLike": "LAH-muh",
+      "ipa": "/ˈlɑː.mə/",
+      "ttsAlias": "lah muh",
+      "commonMistakes": "“L-L-A-M-A” spelled out, “el-LAH-muh”, “YAH-muh”",
+      "why": "The name abbreviates “Large Language Model Meta AI” but is spelled to match the animal, so you say the English word llama: LAH-muh, the double l is one l, stressed first. The old mixed-case LLaMA makes TTS treat it as an acronym and spell it out. Cambridge gives /ˈlɑː.mə/.",
+      "page": "https://voicesmiths.com/pronounce/llama",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/llama-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/llama-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/llama-example.mp3"
+      }
+    },
+    {
+      "term": "LLM",
+      "sayLike": "L-L-M",
+      "ipa": "/ˌɛl ɛl ˈɛm/",
+      "ttsAlias": "ell ell em",
+      "commonMistakes": "\"lum\"",
+      "why": "Three separate letters. It is an initialism and never becomes a word, unlike RAG, which is said as one. In Chinese, either the letters or the phrase for large model works.",
+      "page": "https://voicesmiths.com/pronounce/llm",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/llm-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/llm-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/llm-example.mp3"
+      }
+    },
+    {
+      "term": "Lua",
+      "sayLike": "LOO-ah",
+      "ipa": "/ˈluː.ə/",
+      "ttsAlias": "loo uh",
+      "commonMistakes": "\"L-U-A\" spelled out, \"loo-AY\", \"lwah\"",
+      "why": "People often write it as all-caps LUA, and then readers and machines spell it out as an acronym. The official site says it plainly: Lua is pronounced LOO-ah, means \"moon\" in Portuguese, is not an acronym, and should not be written LUA. The stress is on the first syllable and the a is light.",
+      "page": "https://voicesmiths.com/pronounce/lua",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/lua-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/lua-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/lua-example.mp3"
+      }
+    },
+    {
+      "term": "Matplotlib",
+      "sayLike": "MAT-plot-lib",
+      "ipa": "/ˈmætplɒtlɪb/",
+      "ttsAlias": "mat plot lib",
+      "commonMistakes": "\"MATH-plot-lib\", \"mat-plot-LIBE\", \"MATE-plot-lib\"",
+      "why": "The name blends MATLAB, plot and library, because it set out to give Python MATLAB-style plotting. So it is read in three parts: \"mat\" with a short a as at the start of MATLAB, \"plot\", and \"lib\" with a short i, stressed on the first part.",
+      "page": "https://voicesmiths.com/pronounce/matplotlib",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/matplotlib-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/matplotlib-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/matplotlib-example.mp3"
+      }
+    },
+    {
+      "term": "Maven",
+      "sayLike": "MAY-vun",
+      "ipa": "/ˈmeɪvən/",
+      "ttsAlias": "may vun",
+      "commonMistakes": "\"MAH-ven\", \"MAV-en\", \"may-VEN\"",
+      "why": "Maven is an English word borrowed from Yiddish; the Apache site says it means \"accumulator of knowledge\", and in English it means an expert. It is said MAY-vun: the a as in day, with a weak second syllable. Cambridge gives /ˈmeɪ.vən/.",
+      "page": "https://voicesmiths.com/pronounce/maven",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/maven-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/maven-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/maven-example.mp3"
+      }
+    },
+    {
+      "term": "MongoDB",
+      "sayLike": "MON-go-D-B",
+      "ipa": "/ˈmɒŋɡoʊ diː biː/",
+      "ttsAlias": "mon go dee bee",
+      "commonMistakes": "\"mon-GOD-bee\"",
+      "why": "The name is carved out of humongous: MON-go plus the letters D and B. Break it wrong and it sounds like \"my god\".",
+      "page": "https://voicesmiths.com/pronounce/mongodb",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/mongodb-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/mongodb-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/mongodb-example.mp3"
+      }
+    },
+    {
+      "term": "MySQL",
+      "sayLike": "my-ess-cue-ELL",
+      "ipa": "/ˌmaɪˌɛsˌkjuːˈɛl/",
+      "ttsAlias": "my ess cue ell",
+      "commonMistakes": "\"mee-sequel\", \"miss-cue-ell\", \"my-squeal\"",
+      "why": "People split on whether SQL is spelled out or said as \"sequel\", and My often turns into \"mee\". The reference manual says the official reading is \"My Ess Que Ell\", not \"my sequel\", though it does not mind \"my sequel\" or a local reading. It is named after My, the daughter of co-founder Monty Widenius.",
+      "page": "https://voicesmiths.com/pronounce/mysql",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/mysql-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/mysql-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/mysql-example.mp3"
+      }
+    },
+    {
+      "term": "nginx",
+      "sayLike": "engine-x",
+      "ipa": "/ˈendʒɪn ɛks/",
+      "ttsAlias": "engine ex",
+      "commonMistakes": "\"en-jinks\", \"en-gee-eye-en-ex\"",
+      "why": "The name is short for \"engine x\", and the pronunciation keeps the original words: say engine, then the letter X. Because the spelling has no vowels, TTS models tend to spell it out or force it into one syllable. The official nginx documentation states the reading plainly.",
+      "page": "https://voicesmiths.com/pronounce/nginx",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/nginx-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/nginx-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/nginx-example.mp3"
+      }
+    },
+    {
+      "term": "NoSQL",
+      "sayLike": "no-S-Q-L",
+      "ipa": "/ˌnoʊ ˈɛs kjuː ˈɛl/",
+      "ttsAlias": "no ess cue ell",
+      "commonMistakes": "\"no-squeal\"",
+      "why": "Say \"no\" then the letters S-Q-L. The name means \"not only SQL\", not a rejection of it.",
+      "page": "https://voicesmiths.com/pronounce/nosql",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/nosql-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/nosql-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/nosql-example.mp3"
+      }
+    },
+    {
+      "term": "NuGet",
+      "sayLike": "NEW-get",
+      "ipa": "/ˈnjuːɡɛt/",
+      "ttsAlias": "new get",
+      "commonMistakes": "\"nugget\"",
+      "why": "Microsoft says new-get, not nugget. The single g in the spelling is the clue.",
+      "page": "https://voicesmiths.com/pronounce/nuget",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/nuget-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/nuget-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/nuget-example.mp3"
+      }
+    },
+    {
+      "term": "NumPy",
+      "sayLike": "NUM-pie",
+      "ipa": "/ˈnʌmpaɪ/",
+      "ttsAlias": "num pie",
+      "commonMistakes": "\"NUM-pee\"",
+      "why": "The ending is \"pie\", not \"pee\", because Py stands for Python. The docs say so explicitly.",
+      "page": "https://voicesmiths.com/pronounce/numpy",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/numpy-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/numpy-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/numpy-example.mp3"
+      }
+    },
+    {
+      "term": "Nuxt",
+      "sayLike": "nuhkst",
+      "ipa": "/nʌkst/",
+      "ttsAlias": "nukst",
+      "commonMistakes": "reading it as \"next\"",
+      "why": "It is not \"next\": the vowel is u, giving \"nukst\". The name blends Vue and Next, but the reading follows the spelling.",
+      "page": "https://voicesmiths.com/pronounce/nuxt",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/nuxt-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/nuxt-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/nuxt-example.mp3"
+      }
+    },
+    {
+      "term": "OAuth",
+      "sayLike": "oh-AWTH",
+      "ipa": "/oʊˈɔːθ/",
+      "ttsAlias": "oh awth",
+      "commonMistakes": "spelling out \"oh-ay-you-tee-aitch\"",
+      "why": "It reads as oh-auth: the letter O plus \"auth\", the front of authorization. It is not an initialism, so it is never spelled out.",
+      "page": "https://voicesmiths.com/pronounce/oauth",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/oauth-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/oauth-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/oauth-example.mp3"
+      }
+    },
+    {
+      "term": "OCaml",
+      "sayLike": "oh-KAM-ul",
+      "ipa": "/oʊˈkæməl/",
+      "ttsAlias": "oh kam ul",
+      "commonMistakes": "\"oh-see-AML\", \"OCK-ml\", \"O-C-A-M-L\" spelled out",
+      "why": "The name is O (for Objective) plus Caml, and Caml sounds like the English \"camel\", which is why the logo is a camel. The mixed capitals make it look like an acronym, so some people spell it out. Wikipedia gives /oʊˈkæməl/, oh-KAM-əl, stressed on KAM.",
+      "page": "https://voicesmiths.com/pronounce/ocaml",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/ocaml-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/ocaml-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/ocaml-example.mp3"
+      }
+    },
+    {
+      "term": "Ollama",
+      "sayLike": "oh-LAH-muh",
+      "ipa": "/oʊˈlɑːmə/",
+      "ttsAlias": "oh lah muh",
+      "commonMistakes": "“OL-uh-muh”, “oh-YAH-muh”",
+      "why": "Ollama first became popular for running Meta’s Llama models locally, and the name is llama with an O in front, so the community says “oh” plus “llama”: oh-LAH-muh, stressed on LAH, the double l as one l. The project has not published a pronunciation note; this is the reading developers use.",
+      "page": "https://voicesmiths.com/pronounce/ollama",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/ollama-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/ollama-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/ollama-example.mp3"
+      }
+    },
+    {
+      "term": "pandas",
+      "sayLike": "PAN-duhz",
+      "ipa": "/ˈpændəz/",
+      "ttsAlias": "pan duhz",
+      "commonMistakes": "\"pan-DAHS\"",
+      "why": "It is simply the English word pandas, stressed on the first syllable. The project insists on the lower-case spelling.",
+      "page": "https://voicesmiths.com/pronounce/pandas",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/pandas-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/pandas-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/pandas-example.mp3"
+      }
+    },
+    {
+      "term": "Perl",
+      "sayLike": "PURL",
+      "ipa": "/pɜːl/",
+      "ttsAlias": "purl",
+      "commonMistakes": "spelling out P-E-R-L, \"pair-l\", \"PER-ul\"",
+      "why": "Larry Wall first wanted to call it Pearl, found an existing language named PEARL before release, and dropped the a. The sound stayed: it is said exactly like pearl, one syllable. Perl is not officially an acronym; \"Practical Extraction and Report Language\" was fitted to it later. Cambridge gives /pɜːl/.",
+      "page": "https://voicesmiths.com/pronounce/perl",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/perl-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/perl-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/perl-example.mp3"
+      }
+    },
+    {
+      "term": "pnpm",
+      "sayLike": "P-N-P-M",
+      "ipa": "/ˌpiː ɛn piː ˈɛm/",
+      "ttsAlias": "pee en pee em",
+      "commonMistakes": "\"pun-pum\"",
+      "why": "Spell it out. The name is short for performant npm.",
+      "page": "https://voicesmiths.com/pronounce/pnpm",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/pnpm-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/pnpm-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/pnpm-example.mp3"
+      }
+    },
+    {
+      "term": "PostgreSQL",
+      "sayLike": "POST-gres-Q-L",
+      "ipa": "/ˈpoʊstɡrɛs ˌkjuː ˈɛl/",
+      "ttsAlias": "post gress cue ell",
+      "commonMistakes": "\"post-gree-sequel\", \"post-gres-cue-ell\" run together",
+      "why": "The project states the reading as post-gres-Q-L. In speech most people just say Postgres, which sidesteps the problem. The friction is SQL itself: some say the letters, others say \"sequel\", and both are in active use.",
+      "page": "https://voicesmiths.com/pronounce/postgresql",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/postgresql-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/postgresql-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/postgresql-example.mp3"
+      }
+    },
+    {
+      "term": "Prisma",
+      "sayLike": "PRIZ-muh",
+      "ipa": "/ˈprɪzmə/",
+      "ttsAlias": "priz muh",
+      "commonMistakes": "\"PRISS-muh\", \"pree-SMAH\"",
+      "why": "Prisma is the word for prism in Latin, German and other languages, matching English prism /ˈprɪzəm/. It is said like prism: the s before m is a voiced z, the stress is on the first syllable and the final a is weak: PRIZ-muh.",
+      "page": "https://voicesmiths.com/pronounce/prisma",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/prisma-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/prisma-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/prisma-example.mp3"
+      }
+    },
+    {
+      "term": "Prometheus",
+      "sayLike": "pruh-MEE-thee-us",
+      "ipa": "/prəˈmiːθiəs/",
+      "ttsAlias": "pruh mee thee us",
+      "commonMistakes": "\"PRO-meth-ee-us\", \"pro-METH-ee-us\"",
+      "why": "The name is that of the Titan of Greek myth who stole fire for humankind, and the English reading follows the myth: stress on the second syllable with a long \"mee\", a \"th\" as in think, and -eus as two syllables, \"ee-us\". Cambridge gives /prəˈmiː.θi.əs/.",
+      "page": "https://voicesmiths.com/pronounce/prometheus",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/prometheus-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/prometheus-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/prometheus-example.mp3"
+      }
+    },
+    {
+      "term": "Python",
+      "sayLike": "PY-thon",
+      "ipa": "/ˈpaɪθɒn/",
+      "ttsAlias": "pie thon",
+      "commonMistakes": "\"pih-THON\"",
+      "why": "The first syllable is \"pie\" and takes the stress. The name honours Monty Python, not the snake.",
+      "page": "https://voicesmiths.com/pronounce/python",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/python-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/python-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/python-example.mp3"
+      }
+    },
+    {
+      "term": "PyTorch",
+      "sayLike": "PIE-torch",
+      "ipa": "/ˈpaɪ tɔːrtʃ/",
+      "ttsAlias": "pie torch",
+      "commonMistakes": "\"pee-torch\"",
+      "why": "The Py is Python, said pie, and the rest is the word torch.",
+      "page": "https://voicesmiths.com/pronounce/pytorch",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/pytorch-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/pytorch-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/pytorch-example.mp3"
+      }
+    },
+    {
+      "term": "Qt",
+      "sayLike": "CUTE",
+      "ipa": "/kjuːt/",
+      "ttsAlias": "cute",
+      "commonMistakes": "\"Q-T\" spelled out, \"cue-tee\"",
+      "why": "Two letters side by side invite \"Q-T\". The official reading is the single word \"cute\", which Wikipedia gives as /kjuːt/. The Q was picked because it looked appealing in the Emacs font of co-founder Haavard Nord, and the t came from Xt, the X Toolkit.",
+      "page": "https://voicesmiths.com/pronounce/qt",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/qt-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/qt-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/qt-example.mp3"
+      }
+    },
+    {
+      "term": "Qwen",
+      "sayLike": "KWEN",
+      "ipa": "/kwɛn/",
+      "ttsAlias": "kwen",
+      "commonMistakes": "“KYOO-wen”, “Q-W-E-N” spelled out",
+      "why": "Qwen comes from the Chinese name Qianwen, “a thousand questions”. A footnote in the team’s Qwen technical report says the pronunciation varies by speaker and gives one way to say it: /kwɛn/, a single syllable rhyming with “when”. A Q without a following u is rare in English, so TTS tends to read the Q as a letter.",
+      "page": "https://voicesmiths.com/pronounce/qwen",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/qwen-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/qwen-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/qwen-example.mp3"
+      }
+    },
+    {
+      "term": "RAG",
+      "sayLike": "rag",
+      "ipa": "/ræɡ/",
+      "ttsAlias": "rag",
+      "commonMistakes": "spelling it out",
+      "why": "Said as the word rag. Its neighbour LLM is spelled out instead, the difference being that RAG forms a pronounceable syllable and LLM does not.",
+      "page": "https://voicesmiths.com/pronounce/rag",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/rag-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/rag-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/rag-example.mp3"
+      }
+    },
+    {
+      "term": "React",
+      "sayLike": "ree-AKT",
+      "ipa": "/riˈækt/",
+      "ttsAlias": "ree act",
+      "commonMistakes": "“REE-akt”, “ray-ACT”",
+      "why": "React is the English verb react, said just as the dictionary has it: two syllables, stressed on the second, AKT, with the short a of “cat”. Learners often stress the first syllable instead. Cambridge gives /riˈækt/.",
+      "page": "https://voicesmiths.com/pronounce/react",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/react-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/react-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/react-example.mp3"
+      }
+    },
+    {
+      "term": "Redis",
+      "sayLike": "RED-iss",
+      "ipa": "/ˈrɛdɪs/",
+      "ttsAlias": "red iss",
+      "commonMistakes": "\"ree-dis\", \"re-DEESE\"",
+      "why": "The name is short for REmote DIctionary Server. Its author, Salvatore Sanfilippo, says RED-iss: the first syllable is red, not reed.",
+      "page": "https://voicesmiths.com/pronounce/redis",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/redis-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/redis-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/redis-example.mp3"
+      }
+    },
+    {
+      "term": "Redux",
+      "sayLike": "REE-ducks",
+      "ipa": "/ˈriːdʌks/",
+      "ttsAlias": "ree ducks",
+      "commonMistakes": "\"RED-ucks\", \"reh-DOOKS\", \"ree-DOO\"",
+      "why": "Dan Abramov has said the name joins reducer and Flux, Facebook’s data-flow pattern, and it happens to be the English word redux, meaning brought back. So it follows the English word: a long \"ree\", and \"dux\" sounds like ducks. Cambridge and the Oxford Learner’s Dictionary both give /ˈriːdʌks/, stressed on the first syllable.",
+      "page": "https://voicesmiths.com/pronounce/redux",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/redux-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/redux-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/redux-example.mp3"
+      }
+    },
+    {
+      "term": "regex",
+      "sayLike": "REG-ex / REJ-ex",
+      "ipa": "/ˈrɛɡɛks/ or /ˈrɛdʒɛks/",
+      "ttsAlias": "regg ex",
+      "commonMistakes": "\"ree-JEX\"",
+      "why": "Both the hard and soft g are used, always with first-syllable stress. The hard g is more common, since regular itself has one.",
+      "page": "https://voicesmiths.com/pronounce/regex",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/regex-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/regex-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/regex-example.mp3"
+      }
+    },
+    {
+      "term": "router",
+      "sayLike": "ROO-ter",
+      "ipa": "/ˈruːtə/",
+      "ttsAlias": "roo ter",
+      "commonMistakes": "\"ROH-ter\" like rotor, \"RUT-er\"",
+      "why": "Router comes from route, and route itself splits by region: British English says \"root\", American English usually \"rowt\". So British speakers say ROO-ter and Americans say ROW-ter; both are correct for their region. Cambridge Dictionary lists UK /ˈruː.tər/ and US /ˈraʊ.t̬ɚ/.",
+      "page": "https://voicesmiths.com/pronounce/router",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/router-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/router-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/router-example.mp3"
+      }
+    },
+    {
+      "term": "Ruby",
+      "sayLike": "ROO-bee",
+      "ipa": "/ˈruːbi/",
+      "ttsAlias": "roo bee",
+      "commonMistakes": "\"RUB-ee\"",
+      "why": "Same as the gemstone, with a long oo and front stress. Yukihiro Matsumoto chose it because ruby is July’s birthstone, the month after pearl, a nod to Perl.",
+      "page": "https://voicesmiths.com/pronounce/ruby",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/ruby-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/ruby-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/ruby-example.mp3"
+      }
+    },
+    {
+      "term": "Rust",
+      "sayLike": "rust",
+      "ipa": "/rʌst/",
+      "ttsAlias": "rust",
+      "commonMistakes": "\"roost\"",
+      "why": "It is the English word rust, one syllable with a short u.",
+      "page": "https://voicesmiths.com/pronounce/rust",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/rust-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/rust-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/rust-example.mp3"
+      }
+    },
+    {
+      "term": "SaaS",
+      "sayLike": "sass",
+      "ipa": "/sæs/",
+      "ttsAlias": "sass",
+      "commonMistakes": "spelling out \"ess-ay-ay-ess\"",
+      "why": "It reads as one word, sass, rhyming with class, never letter by letter.",
+      "page": "https://voicesmiths.com/pronounce/saas",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/saas-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/saas-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/saas-example.mp3"
+      }
+    },
+    {
+      "term": "Sass",
+      "sayLike": "sass",
+      "ipa": "/sæs/",
+      "ttsAlias": "sass",
+      "commonMistakes": "spelling it out",
+      "why": "It is the word sass, one syllable. The full name is Syntactically Awesome Style Sheets.",
+      "page": "https://voicesmiths.com/pronounce/sass",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/sass-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/sass-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/sass-example.mp3"
+      }
+    },
+    {
+      "term": "Scala",
+      "sayLike": "SKAH-luh",
+      "ipa": "/ˈskɑːlə/",
+      "ttsAlias": "skah luh",
+      "commonMistakes": "\"SKAY-luh\"",
+      "why": "An Italian word meaning staircase; the a is ah, not ay.",
+      "page": "https://voicesmiths.com/pronounce/scala",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/scala-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/scala-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/scala-example.mp3"
+      }
+    },
+    {
+      "term": "Scrum",
+      "sayLike": "SKRUM",
+      "ipa": "/skrʌm/",
+      "ttsAlias": "scrum",
+      "commonMistakes": "\"suh-KRUM\", \"scram\", \"scroom\"",
+      "why": "The name comes from the rugby scrum: in a 1986 Harvard Business Review paper, Hirotaka Takeuchi and Ikujiro Nonaka used it for a team moving forward as a unit. So it is the plain English word: one syllable, the short u of cup, and s, c and r run together with no vowels in between. Cambridge gives /skrʌm/.",
+      "page": "https://voicesmiths.com/pronounce/scrum",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/scrum-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/scrum-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/scrum-example.mp3"
+      }
+    },
+    {
+      "term": "SCSI",
+      "sayLike": "SKUZ-ee",
+      "ipa": "/ˈskʌzi/",
+      "ttsAlias": "scuzzy",
+      "commonMistakes": "spelling out \"ess-see-ess-eye\", \"SKAH-zee\"",
+      "why": "Four capitals with no vowel look like something to spell out letter by letter. In the industry it is said as one word, SKUZ-ee, which sounds exactly like the slang word scuzzy. The Wikipedia article on SCSI gives /ˈskʌzi/, SKUZ-ee, in its first line.",
+      "page": "https://voicesmiths.com/pronounce/scsi",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/scsi-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/scsi-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/scsi-example.mp3"
+      }
+    },
+    {
+      "term": "SQL",
+      "sayLike": "S-Q-L / sequel",
+      "ipa": "/ˌɛs kjuː ˈɛl/ or /ˈsiːkwəl/",
+      "ttsAlias": "ess cue ell",
+      "commonMistakes": "\"squall\", \"skwull\"",
+      "why": "Both readings are standard: the letters S-Q-L follow the ANSI name, while \"sequel\" comes from its predecessor, SEQUEL. Pick one per team. What it is never is a single syllable like \"squall\".",
+      "page": "https://voicesmiths.com/pronounce/sql",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/sql-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/sql-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/sql-example.mp3"
+      }
+    },
+    {
+      "term": "SQLite",
+      "sayLike": "S-Q-L-ite",
+      "ipa": "/ˌɛs kjuː ɛl ˈaɪt/",
+      "ttsAlias": "ess cue ell ite",
+      "commonMistakes": "\"sequel-light\", \"squeel-ite\"",
+      "why": "Its author, D. Richard Hipp, says \"S-Q-L-ite\" in interviews, three letter names plus \"ite\", and accepts \"sequel-lite\" as well. The docs set no official reading; the one clear error is saying it as one word, \"squeal\".",
+      "page": "https://voicesmiths.com/pronounce/sqlite",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/sqlite-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/sqlite-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/sqlite-example.mp3"
+      }
+    },
+    {
+      "term": "SSH",
+      "sayLike": "S-S-H",
+      "ipa": "/ˌɛs ɛs ˈeɪtʃ/",
+      "ttsAlias": "ess ess aitch",
+      "commonMistakes": "\"shh\"",
+      "why": "Three letters, the last said aitch. It stands for Secure Shell, though the full name is rarely used in speech.",
+      "page": "https://voicesmiths.com/pronounce/ssh",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/ssh-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/ssh-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/ssh-example.mp3"
+      }
+    },
+    {
+      "term": "sudo",
+      "sayLike": "SOO-doo",
+      "ipa": "/ˈsuːduː/",
+      "ttsAlias": "soo doo",
+      "commonMistakes": "\"SUD-oh\" (rhymes with mud), \"S-U-D-O\" spelled out, \"sue-DOH\"",
+      "why": "It started as \"superuser do\": su is the switch-user command and do is the English word. The official project site, sudo.ws, writes it as su \"do\", that is, soo-doo. Because it looks like \"pseudo\", many people say SOO-doh, which is widely accepted too.",
+      "page": "https://voicesmiths.com/pronounce/sudo",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/sudo-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/sudo-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/sudo-example.mp3"
+      }
+    },
+    {
+      "term": "SUSE",
+      "sayLike": "SOO-suh",
+      "ipa": "/ˈsuːsə/",
+      "ttsAlias": "soo suh",
+      "commonMistakes": "\"soos\", \"SOO-zee\", \"S-U-S-E\" spelled out",
+      "why": "The name began as a German acronym for Software- und System-Entwicklung (software and systems development), so it is read the German way, in two syllables with the final e sounded. English readers often treat that e as silent and say one syllable, \"soos\", or spell the letters out. Wikipedia gives SOO-sə and SOO-zə for English.",
+      "page": "https://voicesmiths.com/pronounce/suse",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/suse-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/suse-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/suse-example.mp3"
+      }
+    },
+    {
+      "term": "Svelte",
+      "sayLike": "svelt",
+      "ipa": "/svɛlt/",
+      "ttsAlias": "svelt",
+      "commonMistakes": "\"SVEL-tay\"",
+      "why": "It is the English word svelte, one syllable, with a silent final e.",
+      "page": "https://voicesmiths.com/pronounce/svelte",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/svelte-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/svelte-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/svelte-example.mp3"
+      }
+    },
+    {
+      "term": "Swagger",
+      "sayLike": "SWAG-er",
+      "ipa": "/ˈswæɡə/",
+      "ttsAlias": "swagger",
+      "commonMistakes": "\"SWAH-ger\", \"SWAJ-er\"",
+      "why": "Swagger is the English word for a confident strut: a short a as in cat, a hard g, stressed on the first syllable. Cambridge gives UK /ˈswæɡ.ər/ and US /ˈswæɡ.ɚ/.",
+      "page": "https://voicesmiths.com/pronounce/swagger",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/swagger-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/swagger-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/swagger-example.mp3"
+      }
+    },
+    {
+      "term": "Swift",
+      "sayLike": "SWIFT",
+      "ipa": "/swɪft/",
+      "ttsAlias": "swift",
+      "commonMistakes": "“suh-WIF-tuh”, “sweeft”",
+      "why": "Swift is the English word swift, “fast”: one syllable with a short i, rhyming with “gift”. Native speakers do not stumble on it; the trap is adding vowels between s, w, f and t so it turns into several syllables. Cambridge gives /swɪft/.",
+      "page": "https://voicesmiths.com/pronounce/swift",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/swift-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/swift-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/swift-example.mp3"
+      }
+    },
+    {
+      "term": "TLS",
+      "sayLike": "T-L-S",
+      "ipa": "/ˌtiː ɛl ˈɛs/",
+      "ttsAlias": "tee ell ess",
+      "commonMistakes": "\"tulz\"",
+      "why": "Three separate letters. It succeeded SSL, and although certificates and the protocol are now TLS, people still say SSL certificate for the same thing.",
+      "page": "https://voicesmiths.com/pronounce/tls",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/tls-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/tls-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/tls-example.mp3"
+      }
+    },
+    {
+      "term": "Traefik",
+      "sayLike": "TRAF-ik",
+      "ipa": "/ˈtræfɪk/",
+      "ttsAlias": "traffic",
+      "commonMistakes": "\"TRAY-fik\", \"TREE-fik\", \"tra-EE-fik\"",
+      "why": "The \"ae\" in the spelling suggests \"ay\" or two separate vowels. The project README settles it in the first line: Traefik is pronounced \"traffic\", exactly like the English word; the spelling just makes the name distinctive.",
+      "page": "https://voicesmiths.com/pronounce/traefik",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/traefik-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/traefik-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/traefik-example.mp3"
+      }
+    },
+    {
+      "term": "tuple",
+      "sayLike": "TOO-pul / TUH-pul",
+      "ipa": "/ˈtuːpəl/ or /ˈtʌpəl/",
+      "ttsAlias": "too pul",
+      "commonMistakes": "\"tup-LAY\"",
+      "why": "Both readings are current: TOO-pul is more American, TUH-pul more British. Either way the stress is first.",
+      "page": "https://voicesmiths.com/pronounce/tuple",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/tuple-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/tuple-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/tuple-example.mp3"
+      }
+    },
+    {
+      "term": "Ubuntu",
+      "sayLike": "oo-BOON-too",
+      "ipa": "/ʊˈbʊntuː/",
+      "ttsAlias": "oo boon too",
+      "commonMistakes": "\"you-BAN-too\", \"uh-BUN-too\"",
+      "why": "All three syllables use rounded vowels, with stress in the middle: oo-BOON-too. Turning the first syllable into \"you\" is the usual slip.",
+      "page": "https://voicesmiths.com/pronounce/ubuntu",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/ubuntu-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/ubuntu-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/ubuntu-example.mp3"
+      }
+    },
+    {
+      "term": "URL",
+      "sayLike": "you-ar-EL",
+      "ipa": "/ˌjuː.ɑːˈrel/",
+      "ttsAlias": "you are ell",
+      "commonMistakes": "“oorl”, “YOO-ar-el” with stress on the first letter",
+      "why": "URL is an initialism, and the standard reading spells it out, U-R-L, with the stress on the last letter like most initialisms. Cambridge gives /ˌjuː.ɑːrˈel/.",
+      "page": "https://voicesmiths.com/pronounce/url",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/url-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/url-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/url-example.mp3"
+      }
+    },
+    {
+      "term": "Vim",
+      "sayLike": "VIM",
+      "ipa": "/vɪm/",
+      "ttsAlias": "vim",
+      "commonMistakes": "\"vee-eye-em\", \"veem\", \"vime\"",
+      "why": "Vim stands for Vi IMproved, but the official help file is explicit: Vim is pronounced as one word, like Jim, not vi-ai-em, and it is written with a capital because it is a name, again like Jim.",
+      "page": "https://voicesmiths.com/pronounce/vim",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/vim-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/vim-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/vim-example.mp3"
+      }
+    },
+    {
+      "term": "Vite",
+      "sayLike": "veet",
+      "ipa": "/viːt/",
+      "ttsAlias": "veet",
+      "commonMistakes": "rhyming it with \"bite\"",
+      "why": "The name is the French word for fast, said \"veet\", rhyming with beet. The homepage calls this out because English readers almost all say \"vight\".",
+      "page": "https://voicesmiths.com/pronounce/vite",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/vite-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/vite-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/vite-example.mp3"
+      }
+    },
+    {
+      "term": "Vue",
+      "sayLike": "VIEW",
+      "ipa": "/vjuː/",
+      "ttsAlias": "view",
+      "commonMistakes": "\"voo\", \"voo-ee\", \"V-U-E\" spelled out",
+      "why": "Vue is the French word for \"view\", and English spelling rules push people toward \"voo\" or \"voo-ee\". The official docs settle it in their first sentence: pronounced /vjuː/, like \"view\". It began as a view-layer library, so the name and the sound both point at view.",
+      "page": "https://voicesmiths.com/pronounce/vue",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/vue-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/vue-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/vue-example.mp3"
+      }
+    },
+    {
+      "term": "webpack",
+      "sayLike": "WEB-pack",
+      "ipa": "/ˈwɛb pæk/",
+      "ttsAlias": "web pack",
+      "commonMistakes": "\"web-PACK\" with end stress",
+      "why": "Stress up front with two clear parts, never web-PACK. The project insists on lower case and the docs explicitly ask people not to write WebPack or Webpack.",
+      "page": "https://voicesmiths.com/pronounce/webpack",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/webpack-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/webpack-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/webpack-example.mp3"
+      }
+    },
+    {
+      "term": "Wi-Fi",
+      "sayLike": "WHY-fie",
+      "ipa": "/ˈwaɪ faɪ/",
+      "ttsAlias": "why fie",
+      "commonMistakes": "\"wee-fee\"",
+      "why": "Both syllables rhyme with eye: WHY-fie. It is not short for wireless fidelity; it is a coined trademark.",
+      "page": "https://voicesmiths.com/pronounce/wifi",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/wifi-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/wifi-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/wifi-example.mp3"
+      }
+    },
+    {
+      "term": "Xcode",
+      "sayLike": "X-code",
+      "ipa": "/ˈɛks koʊd/",
+      "ttsAlias": "ex code",
+      "commonMistakes": "\"zee-code\", \"cross-code\"",
+      "why": "The X is the letter name, \"ex\", not a z sound. Two pieces: ex plus code.",
+      "page": "https://voicesmiths.com/pronounce/xcode",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/xcode-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/xcode-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/xcode-example.mp3"
+      }
+    },
+    {
+      "term": "YAML",
+      "sayLike": "YAM-ul",
+      "ipa": "/ˈjæməl/",
+      "ttsAlias": "yam ul",
+      "commonMistakes": "spelling it out as \"why-ay-em-el\"",
+      "why": "The specification says it rhymes with camel: YAM-ul, with the first syllable like the vegetable yam. The all-caps spelling is what pushes models to spell it out.",
+      "page": "https://voicesmiths.com/pronounce/yaml",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/yaml-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/yaml-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/yaml-example.mp3"
+      }
+    },
+    {
+      "term": "Yarn",
+      "sayLike": "YARN",
+      "ipa": "/jɑːn/",
+      "ttsAlias": "yarn",
+      "commonMistakes": "spelling out Y-A-R-N, or saying \"yearn\"",
+      "why": "Yarn is the English word for knitting thread: one syllable with the long \"ah\" of car. It is not an acronym, so there is no reason to spell it out. Cambridge gives UK /jɑːn/ and US /jɑːrn/.",
+      "page": "https://voicesmiths.com/pronounce/yarn",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/yarn-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/yarn-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/yarn-example.mp3"
+      }
+    },
+    {
+      "term": "Zig",
+      "sayLike": "ZIG",
+      "ipa": "/zɪɡ/",
+      "ttsAlias": "zig",
+      "commonMistakes": "spelling out Z-I-G, \"zeeg\", \"jig\"",
+      "why": "Say it like the first half of zigzag: one syllable, a buzzing z, a short i and a hard g. According to Wikipedia, Andrew Kelley picked the name from a script that generated random letter combinations starting with z, so it carries no meaning and is not an acronym.",
+      "page": "https://voicesmiths.com/pronounce/zig",
+      "audio": {
+        "right": "https://voicesmiths.com/audio/pronounce/zig-right.mp3",
+        "wrong": "https://voicesmiths.com/audio/pronounce/zig-wrong.mp3",
+        "example": "https://voicesmiths.com/audio/pronounce/zig-example.mp3"
+      }
+    }
+  ]
+}
