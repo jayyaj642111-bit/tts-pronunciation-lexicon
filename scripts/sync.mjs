@@ -15,11 +15,22 @@ import { readFileSync, writeFileSync } from 'node:fs';
 const BASE = process.env.LEXICON_BASE || 'https://voicesmiths.com/pronounce';
 
 async function get(path) {
-  const res = await fetch(`${BASE}/${path}`, {
-    headers: { 'User-Agent': 'tts-pronunciation-lexicon-sync' },
-  });
-  if (!res.ok) throw new Error(`${path}: HTTP ${res.status}`);
-  return res.text();
+  let last;
+  for (let attempt = 1; attempt <= 4; attempt++) {
+    try {
+      const res = await fetch(`${BASE}/${path}`, {
+        headers: { 'User-Agent': 'tts-pronunciation-lexicon-sync' },
+        signal: AbortSignal.timeout(30_000),
+      });
+      if (!res.ok) throw new Error(`${path}: HTTP ${res.status}`);
+      return await res.text();
+    } catch (e) {
+      last = e;
+      console.warn(`${path}: attempt ${attempt} failed: ${e.cause?.code || e.message}`);
+      await new Promise((r) => setTimeout(r, attempt * 5_000));
+    }
+  }
+  throw last;
 }
 
 const jsonText = await get('tech-terms.json');
